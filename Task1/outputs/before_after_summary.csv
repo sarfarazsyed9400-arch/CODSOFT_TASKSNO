@@ -1,0 +1,10 @@
+Metric,Before (Raw),After (Cleaned)
+Total Rows,"12,180","11,814"
+Total Columns,13,18
+Exact Duplicate Rows,180,0
+Invalid Quantity (<= 0),192,0
+Actionable Nulls (excl. Rating),"1,237",0
+Customer Rating Nulls (Unrated),"6,150","5,968 (kept NaN intentionally)"
+Payment Method Variants,20,6
+Country Variants,24,7
+Order Date Dtype,str (5 formats),datetime64[ns]
