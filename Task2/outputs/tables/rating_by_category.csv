@@ -1,0 +1,9 @@
+product_category,rated_orders,mean_rating,median_rating,std_rating
+Electronics,707,4.001,4.0,1.108
+Home & Kitchen,752,3.914,4.0,1.111
+Fashion,729,3.904,4.0,1.095
+Sports,695,3.896,4.0,1.101
+Beauty,722,3.882,4.0,1.102
+Grocery,729,3.879,4.0,1.104
+Toys,745,3.877,4.0,1.149
+Books,767,3.847,4.0,1.136

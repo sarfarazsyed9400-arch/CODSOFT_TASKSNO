@@ -1,0 +1,6 @@
+order_status,orders,net_revenue,share_pct
+Delivered,6472,770333.28,54.78
+Shipped,1797,213224.78,15.21
+Pending,1370,161735.31,11.6
+Cancelled,1178,139470.17,9.97
+Returned,997,113263.25,8.44

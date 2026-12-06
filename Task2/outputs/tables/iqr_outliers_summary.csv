@@ -1,0 +1,4 @@
+column,Q1,Q3,IQR,lower_bound,upper_bound,outlier_count,outlier_pct,observed_max
+unit_price_usd,22.03,87.74,65.7,-76.53,186.3,415,3.51,249.84
+quantity,1.0,3.0,2.0,-2.0,6.0,0,0.0,5.0
+net_amount_usd,31.64,147.6,115.96,-142.3,321.55,934,7.91,1249.2

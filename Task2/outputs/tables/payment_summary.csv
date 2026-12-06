@@ -1,0 +1,7 @@
+payment_method,orders,total_net_revenue,aov_usd,order_share_pct
+Cash on Delivery,2041,235773.29,115.52,17.28
+PayPal,2008,248106.06,123.56,17.0
+Credit Card,2000,235287.14,117.64,16.93
+Net Banking,1990,240733.84,120.97,16.84
+UPI,1897,217535.89,114.67,16.06
+Debit Card,1878,220590.57,117.46,15.9
